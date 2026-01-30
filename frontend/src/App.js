@@ -6,6 +6,9 @@ import './index.css';
 
 // We import all the components we need in our app
 import Navbar from "./components/navbar";
+
+import MbtaAlertsPage from "./components/pages/mbtaAlerts";
+import AlertMyPage from "./components/pages/alertMyPage";
 import LandingPage from "./components/pages/landingPage";
 import HomePage from "./components/pages/homePage";
 import Login from "./components/pages/loginPage";
@@ -32,9 +35,12 @@ const App = () => {
           <Route exact path="/" element={<LandingPage />} />
           <Route exact path="/home" element={<HomePage />} />
           <Route exact path="/login" element={<Login />} />
+          <Route exact path="/mbtaAlerts" element={<MbtaAlertsPage />} />
+          <Route exact path="/alertMyPage" element={<AlertMyPage />} />
           <Route exact path="/signup" element={<Signup />} />
           <Route path="/privateUserProfile" element={<PrivateUserProfile />} />
-        </Routes>
+        </Routes> 
+    
       </UserContext.Provider>
     </>
   );

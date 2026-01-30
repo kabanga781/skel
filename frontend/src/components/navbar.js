@@ -6,6 +6,7 @@ import ReactNavbar from 'react-bootstrap/Navbar';
 
 
 // Here, we display our Navbar
+<Nav.Link href="/mbtaAPI">mbtaAPI</Nav.Link>
 export default function Navbar() {
   // We are pulling in the user's info but not using it for now.
   // Warning disabled: 
@@ -24,6 +25,8 @@ export default function Navbar() {
     <Container>
       <Nav className="me-auto">
         <Nav.Link href="/">Start</Nav.Link>
+        <Nav.Link href="/mbtaAlerts">Alerts</Nav.Link>
+        <Nav.Link href="/alertMyPage">AlertMyPage</Nav.Link>
         <Nav.Link href="/home">Home</Nav.Link>
         <Nav.Link href="/privateUserProfile">Profile</Nav.Link>
       </Nav>
